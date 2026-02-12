@@ -199,10 +199,3 @@ Response:
 ### Backend (Supabase)
 Already deployed! The database and Edge Functions are hosted on Supabase.
 
-## License
-
-MIT
-
-## Author
-
-Created as part of a full-stack development assignment demonstrating MERN-like stack capabilities with modern alternatives (Supabase instead of MongoDB/Express/Node separately).
